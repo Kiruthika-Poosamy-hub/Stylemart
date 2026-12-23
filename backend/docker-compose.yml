@@ -1,0 +1,19 @@
+services:
+  shopping_mart_backend:
+    build: .
+    container_name: shopping_mart_backend
+    restart: unless-stopped
+    ports:
+      - "5003:5000"
+    env_file:
+      - .env
+    volumes:
+      - ./uploads:/app/uploads
+      - ../frontend/assets:/app/frontend_assets
+    networks:
+      - stylemart_network
+
+networks:
+  stylemart_network:
+    external: true
+    name: shopping_mart_backend_default

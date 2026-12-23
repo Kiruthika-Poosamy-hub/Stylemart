@@ -1,0 +1,26 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and generated files
+node_modules/
+dist/
+build/
+.dart_tool/
+.pub-cache/
+coverage/
+
+# Backups and logs
+backups/
+*.archive
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+backend/uploads/products/stylemart_upload_test/
+
+!.env.example
+backend/uploads/products/stylemart_audit_*/

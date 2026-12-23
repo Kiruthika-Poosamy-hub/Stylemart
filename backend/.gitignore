@@ -1,0 +1,18 @@
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+
+# Debug logs
+*.log
+npm-debug.log*
+
+# Database backups
+/backups/
+
+!.env.example
