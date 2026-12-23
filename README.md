@@ -27,6 +27,37 @@ It provides an online shopping experience for men's, women's and kids' clothing 
 - View performance reports
 - View SMS outbox
 
+## Application Screenshots
+
+### Customer App
+
+<p align="center">
+  <img src="frontend/assets/screenshots/1_splash_screen.jpeg" width="180" alt="Splash Screen">
+  <img src="frontend/assets/screenshots/2_login_screen.jpeg" width="180" alt="Login Screen">
+  <img src="frontend/assets/screenshots/3_home_screen.jpeg" width="180" alt="Home Screen">
+</p>
+
+<p align="center">
+  <img src="frontend/assets/screenshots/4_product_screen.jpeg" width="180" alt="Product Screen">
+  <img src="frontend/assets/screenshots/5_cart_screen.jpeg" width="180" alt="Cart Screen">
+  <img src="frontend/assets/screenshots/6_wishlist_screen.jpeg" width="180" alt="Wishlist Screen">
+</p>
+
+<p align="center">
+  <img src="frontend/assets/screenshots/7_profile_screen.jpeg" width="180" alt="Profile Screen">
+  <img src="frontend/assets/screenshots/8_orders_screen.jpeg" width="180" alt="Orders Screen">
+  <img src="frontend/assets/screenshots/9_checkout_screen.jpeg" width="180" alt="Checkout Screen">
+</p>
+
+### Administrator Panel
+
+<p align="center">
+  <img src="frontend/assets/screenshots/10_admin_screen.jpeg" width="180" alt="Admin Screen">
+  <img src="frontend/assets/screenshots/11_order_detail_screen.jpeg" width="180" alt="Order Details">
+  <img src="frontend/assets/screenshots/12_performance_screen.jpeg" width="180" alt="Performance Screen">
+  <img src="frontend/assets/screenshots/13_stock_screen.jpeg" width="180" alt="Stock Management">
+</p>
+
 ## Technology Stack
 
 - Frontend: Flutter and Dart
